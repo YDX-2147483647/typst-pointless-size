@@ -572,7 +572,7 @@
     ],
   ),
   CLReq-main: (
-    brief: [#link("https://www.w3.org/TR/clreq/#considerations_in_designing_type_area")[§7.1.1.5 基本版式设计的注意事项 - 中文排版需求 | W3C 小组备忘草稿]，2026-05-03 版],
+    brief: [#link("https://www.w3.org/TR/clreq/#considerations_in_designing_type_area")[§7.1.1.5 基本版式设计的注意事项 - 中文排版需求 | W3C 小组备忘录草案]，2026-05-03 版],
     categories: ("2-doc", "2013~/2019"),
     notes: [
       #quote[“号”由于当年金属活字各地厂家的规范不一而不尽相同……不作为规范性规定。]
@@ -2315,7 +2315,7 @@
 
       CSS规定默认`font-size`是medium。对于当前主流平台（现代主流浏览器、高分辨率屏幕），这个默认值相当于CSS中的`16px`，等于CSS中的`12pt`，也等于物理长度 $12 pt$；不过对于其它平台，只能保证CSS中的`16px`等于CSS中的`12pt`，而无法保证`font-size`默认值、物理长度 $12 pt$ 与它的关系。为便于理解，以下画图时均以默认值作为 $12 pt$，另有说明时除外。
 
-      #link("https://drafts.csswg.org/css-fonts-4/#absolute-size-mapping")[§2.5.1. Absolute Size Keyword Mapping Table - CSS Fonts Module Level 4 | W3C编辑草稿]（2026-08-18版）规定了几种absolute-size关键字。这些关键字可用于设置`font-size`，不过实际并不常用。此节内容如下。
+      #link("https://drafts.csswg.org/css-fonts-4/#absolute-size-mapping")[§2.5.1. Absolute Size Keyword Mapping Table - CSS Fonts Module Level 4 | W3C编辑草案]（2026-08-18版）规定了几种absolute-size关键字。这些关键字可用于设置`font-size`，不过实际并不常用。此节内容如下。
 
       #quote-en[
         The following table provides user agent guidelines for the absolute-size scaling factor and their mapping to HTML heading and absolute font-sizes. The "medium" value is used as the reference middle value. The user agent may fine-tune these values for different fonts or different types of display devices.
@@ -2403,9 +2403,9 @@
             .map(((n, g)) => (g, calc.round(10 * calc.pow(1.5, n - 3), digits: 4))),
         )
 
-      + #link("https://www.w3.org/TR/WD-CSS2-971104/fonts.html#value-def-absolute-size")[1997-11-04 CSS 2工作草稿]把 #text(lang: "en", "[ xx-small … xx-large ]") 放到了单独一行。
+      + #link("https://www.w3.org/TR/WD-CSS2-971104/fonts.html#value-def-absolute-size")[1997-11-04 CSS 2工作草案]把 #text(lang: "en", "[ xx-small … xx-large ]") 放到了单独一行。
 
-      + #link("https://www.w3.org/TR/1998/PR-CSS2-19980324/fonts.html#value-def-absolute-size")[1998-03-24 CSS 2拟推荐标准]的描述如下。（其前一版本#link("https://www.w3.org/TR/1998/WD-css2-19980128/fonts.html#value-def-absolute-size")[1998-01-28]尚按公比 $1.5$。）
+      + #link("https://www.w3.org/TR/1998/PR-CSS2-19980324/fonts.html#value-def-absolute-size")[1998-03-24 CSS 2提案推荐标准]的描述如下。（其前一版本#link("https://www.w3.org/TR/1998/WD-css2-19980128/fonts.html#value-def-absolute-size")[1998-01-28]尚按公比 $1.5$。）
         #quote-en[
           An #"<absolute-size>" keyword refers to an entry in a table of font sizes computed and kept by the user agent. Possible values are:
 
@@ -2422,7 +2422,7 @@
             .map(((n, g)) => (g, calc.round(rem * calc.pow(1.2, n - 3), digits: 4))),
         )
 
-      + #link("https://www.w3.org/TR/2002/WD-css3-fonts-20020802/#font-size")[2002-08-02 CSS 3工作草稿]的描述如下。这一版将比例改为现值并用表格展示；但xxx-large仍非可能取值，表格末列也只填了比例和 XHTML font sizes，而未填absolute-size。（其前一版本#link("https://www.w3.org/TR/2001/WD-css3-fonts-20010731/#value-def-absolute-size")[2001-07-31]尚按公比 $1.2$。）
+      + #link("https://www.w3.org/TR/2002/WD-css3-fonts-20020802/#font-size")[2002-08-02 CSS 3工作草案]的描述如下。这一版将比例改为现值并用表格展示；但xxx-large仍非可能取值，表格末列也只填了比例和 XHTML font sizes，而未填absolute-size。（其前一版本#link("https://www.w3.org/TR/2001/WD-css3-fonts-20010731/#value-def-absolute-size")[2001-07-31]尚按公比 $1.2$。）
         #quote-en[
           The following table provides user agent's guideline for the absolute-size scaling factor and their mapping to XHTML heading and absolute font-sizes. The 'medium' value is used as the reference middle value. The user agent may fine tune these values for different fonts or different types of display devices.
 
@@ -2478,9 +2478,9 @@
             .map(((g, p)) => (g, calc.round(p * rem, digits: 4))),
         )
 
-      + #link("https://www.w3.org/TR/2013/WD-css-fonts-3-20130711/#propdef-font-size")[2013-07-11 CSS 3最后工作草稿]把XHTML的说法改成了HTML。(其前一版本#link("https://www.w3.org/TR/2013/WD-css3-fonts-20130212/#propdef-font-size")[2013-02-12]还是XHTML。）
+      + #link("https://www.w3.org/TR/2013/WD-css-fonts-3-20130711/#propdef-font-size")[2013-07-11 CSS 3最后工作草案]把XHTML的说法改成了HTML。(其前一版本#link("https://www.w3.org/TR/2013/WD-css3-fonts-20130212/#propdef-font-size")[2013-02-12]还是XHTML。）
 
-      + #link("https://www.w3.org/TR/2019/WD-css-fonts-4-20191113/#absolute-size-mapping")[2019-11-13 CSS 4工作草稿]添加了xxx-large。（其前一版本#link("https://www.w3.org/TR/2018/WD-css-fonts-4-20180920/#absolute-size-mapping")[2018-09-20]尚无xxx-large。）
+      + #link("https://www.w3.org/TR/2019/WD-css-fonts-4-20191113/#absolute-size-mapping")[2019-11-13 CSS 4工作草案]添加了xxx-large。（其前一版本#link("https://www.w3.org/TR/2018/WD-css-fonts-4-20180920/#absolute-size-mapping")[2018-09-20]尚无xxx-large。）
     ],
   ),
   Tailwind: (
